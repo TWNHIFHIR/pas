@@ -258,7 +258,7 @@ Severity:    #error
 
 Invariant:   applyReason-13
 Description: "若事前審查品項代碼(MedicationRequest.medicationCodeableConcept)為 KC00958229，則給付適應症條件代碼(Claim.item.programCode.coding) 僅可為 P111、P013、P014、P072 或 P141"
-Expression:  "Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'KC00958229').exists() implies Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'KC00958229').all(programCode.coding.code.matches('P111|P013|P014'))"
+Expression:  "Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'KC00958229').exists() implies Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'KC00958229').all(programCode.coding.code.matches('P111|P013|P014|P072|P141'))"
 Severity:    #error
 
 Invariant:   applyReason-14
@@ -303,7 +303,7 @@ Severity:    #error
 
 Invariant:   applyReason-22
 Description: "若事前審查品項代碼(MedicationRequest.medicationCodeableConcept)為 BC27320100，則給付適應症條件代碼(Claim.item.programCode.coding) 僅可為 C50P1、C50R1 或 C50R2"
-Expression:  "Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'BC27320100').exists() implies Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'BC27320100').all(programCode.coding.code.matches('C50P1|C34R1|C50R2'))"
+Expression:  "Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'BC27320100').exists() implies Bundle.entry.resource.item.where(extension.value.ofType(Reference).resolve().medication.coding.code = 'BC27320100').all(programCode.coding.code.matches('C50P1|C50R1|C50R2'))"
 Severity:    #error
 
 
