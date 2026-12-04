@@ -3,9 +3,9 @@
 	"version": "0.1",
 	"type": "fhir.template",
 	"license": "CC0-1.0",
-	"description": "gateKeeper FHIR Template",
-	"base": "fhir.base.template",
+	"description": "CDC FHIR Template",
+	"base": "fhir2.base.template",
 	"dependencies": {
-		"fhir.base.template": "current"
+		"fhir2.base.template": "current"
 	}
 }
