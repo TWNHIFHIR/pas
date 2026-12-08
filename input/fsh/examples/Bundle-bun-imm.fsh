@@ -1,6 +1,6 @@
 Instance: bun-imm
 InstanceOf: BundleImmTWPAS
-Title: "免疫製劑事前審查"
+Title: "免疫製劑事前審查（Bundle）"
 Description: "依據免疫製劑事前審查-Bundle Immunologic Aagent TWPAS Profile呈現免疫製劑事前審查之範例"
 Usage: #example
 * type = http://hl7.org/fhir/bundle-type#collection

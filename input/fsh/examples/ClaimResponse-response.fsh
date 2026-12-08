@@ -1,6 +1,6 @@
 Instance: claim-response-example
 InstanceOf: ClaimResponseTWPAS
-Title: "事前審查回覆"
+Title: "事前審查回覆（ClaimResponse）"
 Description: "依據事前審查回覆-ClaimResponse TWPAS Profile呈現事前審查回覆之範例"
 Usage: #example
 * status = http://hl7.org/fhir/fm-status#active

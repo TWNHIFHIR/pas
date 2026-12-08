@@ -584,7 +584,7 @@ Usage: #inline
 
 Instance: inline-2-diaRep-ima-loinc
 InstanceOf: DiagnosticReportImageTWPAS
-Title: "影像報告-使用LOINC代碼"
+Title: "影像報告-使用LOINC代碼（uuid-2）"
 Description: "依據影像報告-DiagnosticReport Image TWPAS Profile呈現外院報告無法對應ICD-10-PCS之影像報告之範例"
 Usage: #example
 * status = http://hl7.org/fhir/diagnostic-report-status#final
@@ -674,9 +674,9 @@ Usage: #inline
 * series.modality = http://dicom.nema.org/resources/ontology/DCM#CT
 * series.bodySite = http://snomed.info/sct#774007 "Structure of head and/or neck"
 * series.instance[0].uid = "2.25.88017001449189502323411118737039844241"
-* series.instance[=].sopClass = urn:ietf:rfc:3986#urn:oid:1.3.140.10008.5.1.4.1.1.2
+* series.instance[=].sopClass = urn:ietf:rfc:3986#urn:oid:1.2.840.10008.5.1.4.1.1.2
 * series.instance[+].uid = "2.25.88017001449189502323411118737039844242"
-* series.instance[=].sopClass = urn:ietf:rfc:3986#urn:oid:1.3.140.10008.5.1.4.1.1.2
+* series.instance[=].sopClass = urn:ietf:rfc:3986#urn:oid:1.2.840.10008.5.1.4.1.1.2
 * text.status = #generated
 * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
     <div style=\"display: inline-2-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\">

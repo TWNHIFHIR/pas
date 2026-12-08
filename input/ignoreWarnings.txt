@@ -82,3 +82,6 @@ A definition for CodeSystem 'https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/icd
 
 # 查無en-US的Display Name，不影響驗證。
 % the code system https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-medication has no Display Names for the language en-US%
+
+# Valid display in default terminology language, but no zh-TW designation
+There are no valid display names found for the code http://snomed.info/sct#774007 for language(s) 'zh-TW'. The display is 'Structure of head and/or neck' which is a valid display for the default language
