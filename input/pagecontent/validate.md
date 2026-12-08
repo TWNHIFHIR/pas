@@ -18,10 +18,10 @@ body{font-family: arial,"Microsoft JhengHei","微軟正黑體",sans-serif !impor
 
 #### Step 1：手動下載IG Package
 <div style="padding-left: 10px;">
-<p>於「<a href="downloads.html">結構定義與範例檔案下載</a>」頁下載<a href="package.tgz">整個 TWPAS IG 的 Package</a>。</p>
+<p>於「<a href="downloads.html">結構定義與範例檔案下載</a>」頁下載<a href="../package.tgz">整個 TWPAS IG 的 Package</a>。</p>
 <img src="validate/1-1.png" alt="Downloading the Pacakge" style="display: block;margin-left: auto;margin-right: auto;width: 80%;margin-bottom: 15px;" class="figure-img img-responsive img-rounded center-block"/>
 <div class="bg-warning">
-<p><b>下載下來的package.tgz檔案，請先解壓縮成package資料夾檔案！<br/>
+<p><b>下載下來的../package.tgz檔案，請先解壓縮成package資料夾檔案！<br/>
   解壓縮第一次還是package.tar壓縮檔案，解壓縮第二次才是package資料夾。</b></p>
 
 <img src="validate/1-2.gif" alt="Unzip the Pacakge" style="display: block;margin-left: auto;margin-right: auto;width: 70%;" class="figure-img img-responsive img-rounded center-block"/>
@@ -35,7 +35,7 @@ body{font-family: arial,"Microsoft JhengHei","微軟正黑體",sans-serif !impor
 <p>Package Cache檔案路徑如下：</p>
 <li>Windows：c:\users\&lt;username&gt;\.fhir\packages</li>
 <li>Unix/Linux：/~/.fhir/packages</li>
-<p>在packages路徑下創建一個資料夾並命名為「tw.gov.mohw.nhi.pas#1.3.2」，將package.tgz解壓縮後的package資料夾放置於「tw.gov.mohw.nhi.pas#1.3.2」中。</p>
+<p>在packages路徑下創建一個資料夾並命名為「tw.gov.mohw.nhi.pas#1.3.2」，將../package.tgz解壓縮後的package資料夾放置於「tw.gov.mohw.nhi.pas#1.3.2」中。</p>
 <div class="bg-warning"><p><b>若是第一次執行，須自行新增「.fhir」資料夾及其項下的「packages」資料夾。</b></p></div>
 <img src="validate/2.png" alt="Put the Pacakge" style="display: block;margin-left: auto;margin-right: auto;width: 60%;" class="figure-img img-responsive img-rounded center-block"/>
 <div style="clear:both;"></div>

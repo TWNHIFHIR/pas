@@ -1,9 +1,9 @@
 {
-	"name": "cdc-template",
+	"name": "nhi-template",
 	"version": "0.1",
 	"type": "fhir.template",
 	"license": "CC0-1.0",
-	"description": "CDC FHIR Template",
+	"description": "NHI FHIR Template",
 	"base": "fhir2.base.template",
 	"dependencies": {
 		"fhir2.base.template": "current"

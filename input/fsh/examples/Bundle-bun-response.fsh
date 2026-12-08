@@ -1,6 +1,6 @@
 Instance: bun-response
 InstanceOf: BundleResponseTWPAS
-Title: "事前審查回覆"
+Title: "事前審查回覆（Bundle）"
 Description: "依據事前審查回覆-Bundle Response TWPAS Profile呈現事前審查回覆之範例"
 Usage: #example
 * type = http://hl7.org/fhir/bundle-type#searchset

@@ -584,7 +584,7 @@ Usage: #inline
 
 Instance: inline-2-diaRep-ima-loinc
 InstanceOf: DiagnosticReportImageTWPAS
-Title: "影像報告-使用LOINC代碼"
+Title: "影像報告-使用LOINC代碼（uuid-2）"
 Description: "依據影像報告-DiagnosticReport Image TWPAS Profile呈現外院報告無法對應ICD-10-PCS之影像報告之範例"
 Usage: #example
 * status = http://hl7.org/fhir/diagnostic-report-status#final

@@ -1,6 +1,6 @@
 Instance: cla-1
 InstanceOf: ClaimTWPAS
-Title: "事前審查-送核、套組檢驗、多事前審查癌藥品項"
+Title: "事前審查-送核、套組檢驗、多事前審查癌藥品項（Claim）"
 Description: "依據癌藥事前審查-Claim TWPAS Profile呈現事前審查之範例，含兩筆檢驗(查)"
 Usage: #example
 //* identifier.value = "20240831010109051701"
@@ -216,7 +216,7 @@ Usage: #example
 
 Instance: cla-3
 InstanceOf: ClaimTWPAS
-Title: "事前審查-申復、有共病"
+Title: "事前審查-申復、有共病（Claim）"
 Description: "依據癌藥事前審查-Claim TWPAS Profile呈現事前審查之範例"
 Usage: #example
 * extension[encounter].valueReference.reference = "Encounter/enc-min"

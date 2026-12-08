@@ -6,9 +6,27 @@
 <br/>
 
 <div class="bg-warning" style="ol { counter-reset: item } li { display: block } li:before { content: counters（item, ">
-因考量實作需求，於2026/12/4異動以下內容：
+因考量實作需求，於2026/12/8異動以下內容：
     <ol>  
-        <li>修改：<a href="ValueSet-pat-ast.html">ValueSet: LOINC + SCT + NHI-健保事前審查-病人狀態評估項目值集</a>：新增代碼<code>ASDAS-CRP</code>(Ankylosing Spondylitis Disease Activity Score using CRP)、<code>ASDAS-ESR</code>(Ankylosing Spondylitis Disease Activity Score using ESR)。</li>
+        <li>以下值集已調整為引用
+            <a href="https://fhir.nhi.gov.tw/nhiTS/vs/valueset.jsp">健保署專門術語平臺</a>所提供之值集及代碼系統。請實作者留意，<span style="color: red;">若既有實例中有使用到相關值集，須同步檢查並調整對應的代碼系統（system）。</span>
+            <ol>
+                <li>
+                    <strong>LOINC + SCT + NHI-健保事前審查-病人狀態評估項目值集</strong>
+                    <div style="margin-left: 20px;">
+                        • 適用欄位：
+                        <a href="StructureDefinition-Observation-pat-assessment-twpas.html">病人狀態評估項目代碼</a>
+                    </div>
+                    <div style="margin-top: 5px;">
+                        • 代碼系統異動：
+                        <div style="margin-left: 20px;">
+                            異動前：<code>https://nhicore.nhi.gov.tw/pas/CodeSystem/nhi-pat-ast</code><br>
+                            異動後：<code>https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-pat-ast</code>
+                        </div>
+                    </div>
+                </li>
+            </ol>
+        </li>
     </ol>
     請留意這些異動，以避免影響您的實作。
 </div>
