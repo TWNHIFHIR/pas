@@ -103,6 +103,7 @@ pages:
 parameters:
   default-version: false
   apply-version: false
+  no-expansions-files: true
 #  version-comparison-master: 1.0.4
 #  version-comparison:
 #    - 1.0.4

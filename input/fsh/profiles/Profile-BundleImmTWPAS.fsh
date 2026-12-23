@@ -55,7 +55,12 @@ Description:    "此免疫製劑事前審查-Bundle Immunologic Aagent TWPAS Pro
 	medicationRequestApply 1..* MS and
 	coverage 1..1 MS and
 	claimResponse 0..1 MS and
-	organizationOrg 1..1 MS
+	organizationOrg 1..1 MS and
+	vitalSigns 0..* MS
+
+* entry[vitalSigns] ^short = "生命體徵"
+* entry[vitalSigns].resource 1..1 MS
+* entry[vitalSigns].resource only TWCoreObservationVitalSigns
 
 * entry[observationSubjective] ^short = "主觀描述(S)"
 * entry[observationSubjective].resource 1..1 MS

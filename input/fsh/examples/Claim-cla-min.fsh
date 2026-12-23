@@ -50,6 +50,8 @@ Usage: #example
 * supportingInfo[medicalRecord].valueReference.reference = "DocumentReference/doc-medicalRecord-min"
 * supportingInfo[treatmentAssessment].sequence = 15
 * supportingInfo[treatmentAssessment].valueReference.reference = "Observation/obs-tx-min"
+* supportingInfo[vitalSigns].sequence = 16
+* supportingInfo[vitalSigns].valueReference.reference = "Observation/obs-vital-signs"
 * diagnosis.sequence = 1
 * diagnosis.diagnosisCodeableConcept  = https://twcore.mohw.gov.tw/ig/twcore/CodeSystem/icd-10-cm-2023-tw#I50.812
 * diagnosis.extension[recordedDate].valueDate = "2024-01-01"
@@ -184,6 +186,12 @@ Usage: #example
         <p><b>sequence</b>：15</p>
         <p><b>category</b>：<span title=\"Codes:{https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type treatmentAssessment}\">結果資訊</span></p>
         <p><b>value</b>：<a href=\"Observation-obs-tx-min.html\">Observation/obs-tx-min</a></p>
+    </blockquote>
+    <blockquote>
+        <p><b>supportingInfo</b></p>
+        <p><b>sequence</b>：16</p>
+        <p><b>category</b>：<span title=\"Codes:{https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type vitalSigns}\">生命體徵</span></p>
+        <p><b>value</b>：<a href=\"Observation-obs-vital-signs.html\">Observation/obs-vital-signs</a></p>
     </blockquote>
     <h3>Diagnoses</h3>
     <p><b>診斷日期</b>：2024-01-01</p>
