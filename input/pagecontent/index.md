@@ -6,8 +6,10 @@
 <br/>
 
 <div class="bg-warning" style="ol { counter-reset: item } li { display: block } li:before { content: counters（item, ">
-因考量實作需求，於2026/12/8異動以下內容：
+因考量實作需求，於2026/12/21異動以下內容：
     <ol>  
+        <li>修改：<a href="StructureDefinition-Claim-twpas.html">Profile: 癌藥事前審查-Claim TWPAS</a>、<a href="StructureDefinition-Claim-immunologic-agent-twpas.html">Profile: 免疫製劑事前審查-Claim Immunologic Aagent TWPAS</a>：開放填寫生命體徵資料(supportingInfo[vitalSigns])。</li>
+        <li>修改：<a href="ValueSet-medication-path-sct-tw.html">ValueSet: SNOMED CT + 臺灣健保署-健保事前審查-給藥途徑值集</a>：新增代碼<code>1259221004</code>。</li>
         <li>以下值集已調整為引用
             <a href="https://fhir.nhi.gov.tw/nhiTS/vs/valueset.jsp">健保署專門術語平臺</a>所提供之值集及代碼系統。請實作者留意，<span style="color: red;">若既有實例中有使用到相關值集，須同步檢查並調整對應的代碼系統（system）。</span>
             <ol>

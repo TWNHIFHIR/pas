@@ -87,12 +87,19 @@ Description:    "此癌藥事前審查-Claim TWPAS Profile說明本IG如何進�
     treatmentAssessment 0..* and
     bloodgroup 0..1 and
     opd 0..* and
-    allergy 0..* /*and
+    allergy 0..* and
+    vitalSigns 0..* /*and
     diagnosis 0..* and
     subjective 0..* and
     objective 0..* and
     assessment 0..* and
     plan 0..**/
+
+* supportingInfo[vitalSigns] ^short = "生命體徵"
+* supportingInfo[vitalSigns].category = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type#vitalSigns
+* supportingInfo[vitalSigns].timing[x] ..0
+* supportingInfo[vitalSigns].value[x] 1.. MS
+* supportingInfo[vitalSigns].value[x] only Reference(TWCoreObservationVitalSigns)
 
 * supportingInfo[weight] ^short = "病人體重"
 * supportingInfo[weight].category = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type#weight

@@ -88,7 +88,14 @@ Description:    "此免疫製劑事前審查-Claim Immunologic Aagent TWPAS Prof
     treatmentAssessment 0..* and
     bloodgroup 0..1 and
     opd 0..* and
-    allergy 0..*
+    allergy 0..* and
+    vitalSigns 0..*
+
+* supportingInfo[vitalSigns] ^short = "生命體徵"
+* supportingInfo[vitalSigns].category = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type#vitalSigns
+* supportingInfo[vitalSigns].timing[x] ..0
+* supportingInfo[vitalSigns].value[x] 1.. MS
+* supportingInfo[vitalSigns].value[x] only Reference(TWCoreObservationVitalSigns)
 
 * supportingInfo[allergy] ^short = "過敏史"
 * supportingInfo[allergy].category = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-supporting-info-type#allergy

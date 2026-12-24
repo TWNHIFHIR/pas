@@ -1,5 +1,5 @@
 Profile:        OrganizationTWPAS
-Parent:         https://twcore.mohw.gov.tw/ig/twcore/StructureDefinition/Organization-twcore
+Parent:         https://nhicore.nhi.gov.tw/base/StructureDefinition/Organization-twnhibase
 Id:             Organization-twpas
 Title:          "醫事機構-Organization TWPAS"
 Description:    "此醫事機構-Organization TWPAS Profile說明本IG如何進一步定義臺灣核心-機構(TW Core Organization) Profile以呈現事前審查之醫事機構基本資料"

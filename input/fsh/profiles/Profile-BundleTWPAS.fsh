@@ -53,7 +53,12 @@ Description:    "此癌藥事前審查-Bundle TWPAS Profile說明本IG如何進�
 	observationSubjective 0..* MS and
 	observationObjective 0..* MS and
 	clinicalImpression 0..* MS and
-	carePlan 0..* MS
+	carePlan 0..* MS and
+	vitalSigns 0..* MS
+
+* entry[vitalSigns] ^short = "生命體徵"
+* entry[vitalSigns].resource 1..1 MS
+* entry[vitalSigns].resource only TWCoreObservationVitalSigns
 
 * entry[claim] ^short = "事前審查(Claim)"
 * entry[claim].resource 1..1 MS

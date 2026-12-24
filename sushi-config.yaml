@@ -29,6 +29,10 @@ dependencies:
     id: TWCore
     uri: https://twcore.mohw.gov.tw/ig/twcore/ImplementationGuide/tw.gov.mohw.twcore
     version: 0.3.2
+  tw.gov.mohw.nhi.base:
+    id: TWNHIBASE
+    uri: https://nhicore.nhi.gov.tw/base/ImplementationGuide/tw.gov.mohw.nhi.base
+    version: 1.1.0
   #tw.gov.mohw.emr: 0.2.0
   #   uri: https://twcore.mohw.gov.tw/ig/emr/ImplementationGuide/tw.gov.mohw.emr
 #   hl7.fhir.us.mcode:
@@ -103,6 +107,7 @@ pages:
 parameters:
   default-version: false
   apply-version: false
+  no-expansions-files: true
 #  version-comparison-master: 1.0.4
 #  version-comparison:
 #    - 1.0.4

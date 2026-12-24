@@ -7,7 +7,7 @@ Description: "SNOMED CT + 臺灣健保署-健保事前審查-給藥途徑值集�
 代碼對應請參照[臺灣健保署給藥途徑代碼對應SNOMED CT](https://twcore.mohw.gov.tw/ig/twcore/ConceptMap-medication-path-tw.html)
 
 此值集優先採用國際標準碼，國際標準碼未能表述之概念，則以普遍被使用的臺灣健保署給藥途徑代碼表述，請實作者留意。"
-* ^date = "2024-01-16"
+* ^date = "2026-12-01"
 * ^version = "0.3.0"
 * ^copyright = "衛生福利部"
 * ^experimental = false
@@ -41,3 +41,4 @@ Description: "SNOMED CT + 臺灣健保署-健保事前審查-給藥途徑值集�
 * $TWMedicationPath#TPN "全靜脈營養劑"
 * SNOMED_CT#16857009 
 * $TWMedicationPath#IRRIG "沖洗(irrigation)"
+* SNOMED_CT#1259221004

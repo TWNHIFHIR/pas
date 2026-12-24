@@ -1,5 +1,5 @@
 Profile:        DocumentReferenceTWPAS
-Parent:         TWCoreDocumentReference
+Parent:         https://nhicore.nhi.gov.tw/base/StructureDefinition/DocumentReference-twnhibase
 Id:             DocumentReference-twpas
 Title:          "文件參照-DocumentReference TWPAS"
 Description:    "此文件參照-DocumentReference TWPAS Profile說明本IG如何進一步定義臺灣核心-文件參照(TW Core DocumentReference) Profile以呈現事前審查之治療計畫文件及基因報告"
