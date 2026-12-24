@@ -1,5 +1,5 @@
 Profile:        SpecimenTWPAS
-Parent:         TWCoreSpecimen
+Parent:         https://nhicore.nhi.gov.tw/base/StructureDefinition/Specimen-twnhibase
 Id:             Specimen-twpas
 Title:          "基因檢測檢體-Specimen TWPAS"
 Description:    "此基因檢測檢體-Specimen TWPAS Profile說明本IG如何進一步定義臺灣核心-檢體(TW Core Specimen) Profile以呈現事前審查中基因資訊之檢測檢體相關內容"

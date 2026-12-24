@@ -10,7 +10,7 @@ Description:    "此病人狀態評估-Observation Patient Assessment TWPAS Prof
 * effective[x] 1..1 MS
 * effective[x] only dateTime
 * code MS
-* code from PatAst //(extensible)
+* code from https://fhir.nhi.gov.tw/nhi_tsfhir/ValueSet/pat-ast //(extensible)
 * code ^binding.description = "最新參考代碼清單請參考[此檔案](https://www.nhi.gov.tw/ch/dl-75853-85b695304c2c447a94a55a3788019ccf-1.ods)。"
 * code.coding 1..1
 * code.coding.code 1..1
@@ -44,7 +44,7 @@ Description:    "此病人狀態評估-Observation Patient Assessment TWPAS Prof
 * component[hearing-impaired].code.coding 1..1
 * component[hearing-impaired].code.coding.system 1..1
 * component[hearing-impaired].code.coding.code 1..1
-* component[hearing-impaired].code.coding = https://nhicore.nhi.gov.tw/pas/CodeSystem/nhi-pat-ast#C143528
+* component[hearing-impaired].code.coding = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-pat-ast#C143528
 * component[hearing-impaired].value[x] 1..1 MS
 * component[hearing-impaired].value[x] only string
 * component[hearing-impaired].value[x] ^short = "grade1~5"
@@ -54,7 +54,7 @@ Description:    "此病人狀態評估-Observation Patient Assessment TWPAS Prof
 * component[peripheral-motor-neuropathy].code.coding 1..1
 * component[peripheral-motor-neuropathy].code.coding.system 1..1
 * component[peripheral-motor-neuropathy].code.coding.code 1..1
-* component[peripheral-motor-neuropathy].code.coding = https://nhicore.nhi.gov.tw/pas/CodeSystem/nhi-pat-ast#C143750
+* component[peripheral-motor-neuropathy].code.coding = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-pat-ast#C143750
 * component[peripheral-motor-neuropathy].value[x] 1..1 MS
 * component[peripheral-motor-neuropathy].value[x] only string
 * component[peripheral-motor-neuropathy].value[x] ^short = "grade1~5"
@@ -64,7 +64,7 @@ Description:    "此病人狀態評估-Observation Patient Assessment TWPAS Prof
 * component[peripheral-sensory-neuropathy].code.coding 1..1
 * component[peripheral-sensory-neuropathy].code.coding.system 1..1
 * component[peripheral-sensory-neuropathy].code.coding.code 1..1
-* component[peripheral-sensory-neuropathy].code.coding = https://nhicore.nhi.gov.tw/pas/CodeSystem/nhi-pat-ast#C143752
+* component[peripheral-sensory-neuropathy].code.coding = https://fhir.nhi.gov.tw/nhi_tsfhir/CodeSystem/nhi-pat-ast#C143752
 * component[peripheral-sensory-neuropathy].value[x] 1..1 MS
 * component[peripheral-sensory-neuropathy].value[x] only string
 * component[peripheral-sensory-neuropathy].value[x] ^short = "grade1~5"
