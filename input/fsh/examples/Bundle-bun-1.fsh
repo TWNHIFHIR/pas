@@ -5,86 +5,89 @@ Description: "依據癌藥事前審查-Bundle TWPAS Profile呈現癌藥事前審
 Usage: #example
 * type = http://hl7.org/fhir/bundle-type#collection
 * identifier.value = "2025021200111484"
-* entry[0].fullUrl = "https://nhicore.nhi.gov.tw/pas/Claim/cla-1"
-* entry[0].resource = cla-1
+* entry[claim].fullUrl = "https://nhicore.nhi.gov.tw/pas/Claim/cla-1"
+* entry[claim].resource = cla-1
 
-* entry[1].fullUrl = "https://nhicore.nhi.gov.tw/pas/Encounter/enc-min"
-* entry[1].resource = enc-min
+* entry[encounter].fullUrl = "https://nhicore.nhi.gov.tw/pas/Encounter/enc-min"
+* entry[encounter].resource = enc-min
 
-* entry[2].fullUrl = "https://nhicore.nhi.gov.tw/pas/Patient/pat-min"
-* entry[2].resource = pat-min
+* entry[patient].fullUrl = "https://nhicore.nhi.gov.tw/pas/Patient/pat-min"
+* entry[patient].resource = pat-min
 
-* entry[3].fullUrl = "https://nhicore.nhi.gov.tw/pas/Practitioner/pra-min"
-* entry[3].resource = pra-min
+* entry[practitioner].fullUrl = "https://nhicore.nhi.gov.tw/pas/Practitioner/pra-min"
+* entry[practitioner].resource = pra-min
 
-* entry[4].fullUrl = "https://nhicore.nhi.gov.tw/pas/Organization/org-hosp-example"
-* entry[4].resource = org-hosp-example
+* entry[organization].fullUrl = "https://nhicore.nhi.gov.tw/pas/Organization/org-hosp-example"
+* entry[organization].resource = org-hosp-example
 
-* entry[5].fullUrl = "https://nhicore.nhi.gov.tw/pas/DiagnosticReport/diaRep-ima-min"
-* entry[5].resource = diaRep-ima-min
+* entry[diagnosticReportImage].fullUrl = "https://nhicore.nhi.gov.tw/pas/DiagnosticReport/diaRep-ima-min"
+* entry[diagnosticReportImage].resource = diaRep-ima-min
 
-* entry[6].fullUrl = "https://nhicore.nhi.gov.tw/pas/ImagingStudy/imaStu-min"
-* entry[6].resource = imaStu-min
+* entry[imageStudy].fullUrl = "https://nhicore.nhi.gov.tw/pas/ImagingStudy/imaStu-min"
+* entry[imageStudy].resource = imaStu-min
 
-* entry[7].fullUrl = "https://nhicore.nhi.gov.tw/pas/Media/med-min"
-* entry[7].resource = med-min
+* entry[media].fullUrl = "https://nhicore.nhi.gov.tw/pas/Media/med-min"
+* entry[media].resource = med-min
 
-* entry[8].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-cancer-figo"
-* entry[8].resource = obs-cancer-figo
+* entry[observationCancerStage].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-cancer-figo"
+* entry[observationCancerStage].resource = obs-cancer-figo
 
-* entry[9].fullUrl = "https://nhicore.nhi.gov.tw/pas/DiagnosticReport/diaRep-min"
-* entry[9].resource = diaRep-min
+* entry[diagnosticReport].fullUrl = "https://nhicore.nhi.gov.tw/pas/DiagnosticReport/diaRep-min"
+* entry[diagnosticReport].resource = diaRep-min
 
-* entry[10].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-diagnostic-min"
-* entry[10].resource = obs-diagnostic-min
+* entry[observationDiagnostic].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-diagnostic-min"
+* entry[observationDiagnostic].resource = obs-diagnostic-min
 
-* entry[11].fullUrl = "https://nhicore.nhi.gov.tw/pas/Specimen/spe-min"
-* entry[11].resource = spe-min
+* entry[specimen].fullUrl = "https://nhicore.nhi.gov.tw/pas/Specimen/spe-min"
+* entry[specimen].resource = spe-min
 
-* entry[12].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-gene-min"
-* entry[12].resource = doc-gene-min
+* entry[documentReference][0].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-gene-min"
+* entry[documentReference][0].resource = doc-gene-min
 
-* entry[13].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-lab-min"
-* entry[13].resource = obs-lab-min
+* entry[observationLaboratoryResult][0].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-lab-min"
+* entry[observationLaboratoryResult][0].resource = obs-lab-min
 
-* entry[14].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-lab-cbc"
-* entry[14].resource = obs-lab-cbc
+* entry[observationLaboratoryResult][1].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-lab-cbc"
+* entry[observationLaboratoryResult][1].resource = obs-lab-cbc
 
-* entry[15].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-test-min"
-* entry[15].resource = doc-test-min
+* entry[documentReference][1].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-test-min"
+* entry[documentReference][1].resource = doc-test-min
 
-* entry[16].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-pat-nyha"
-* entry[16].resource = obs-pat-nyha
+* entry[observationPatientAssessment].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-pat-nyha"
+* entry[observationPatientAssessment].resource = obs-pat-nyha
 
-* entry[17].fullUrl = "https://nhicore.nhi.gov.tw/pas/MedicationRequest/medReq-treat"
-* entry[17].resource = medReq-treat
+* entry[medicationRequestTreat].fullUrl = "https://nhicore.nhi.gov.tw/pas/MedicationRequest/medReq-treat"
+* entry[medicationRequestTreat].resource = medReq-treat
 
-* entry[18].fullUrl = "https://nhicore.nhi.gov.tw/pas/Procedure/pro-min"
-* entry[18].resource = pro-min
+* entry[procedureRadiotherapy].fullUrl = "https://nhicore.nhi.gov.tw/pas/Procedure/pro-min"
+* entry[procedureRadiotherapy].resource = pro-min
 
-* entry[19].fullUrl = "https://nhicore.nhi.gov.tw/pas/Substance/sub-min"
-* entry[19].resource = sub-min
+* entry[substanceRadiotherapy].fullUrl = "https://nhicore.nhi.gov.tw/pas/Substance/sub-min"
+* entry[substanceRadiotherapy].resource = sub-min
 
-* entry[20].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-careplan-min"
-* entry[20].resource = doc-careplan-min
+* entry[documentReference][2].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-careplan-min"
+* entry[documentReference][2].resource = doc-careplan-min
 
-* entry[21].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-tx-min"
-* entry[21].resource = obs-tx-min
+* entry[observationTreatmentAssessment].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-tx-min"
+* entry[observationTreatmentAssessment].resource = obs-tx-min
 
-* entry[22].fullUrl = "https://nhicore.nhi.gov.tw/pas/MedicationRequest/medReq-apply"
-* entry[22].resource = medReq-apply
+* entry[medicationRequestApply][0].fullUrl = "https://nhicore.nhi.gov.tw/pas/MedicationRequest/medReq-apply"
+* entry[medicationRequestApply][0].resource = medReq-apply
 
-* entry[23].fullUrl = "https://nhicore.nhi.gov.tw/pas/MedicationRequest/medReq-apply-2"
-* entry[23].resource = medReq-apply-2
+* entry[medicationRequestApply][1].fullUrl = "https://nhicore.nhi.gov.tw/pas/MedicationRequest/medReq-apply-2"
+* entry[medicationRequestApply][1].resource = medReq-apply-2
 
-* entry[24].fullUrl = "https://nhicore.nhi.gov.tw/pas/Coverage/cov-min"
-* entry[24].resource = cov-min
+* entry[coverage].fullUrl = "https://nhicore.nhi.gov.tw/pas/Coverage/cov-min"
+* entry[coverage].resource = cov-min
 
-* entry[25].fullUrl = "https://nhicore.nhi.gov.tw/pas/Organization/org-nhi"
-* entry[25].resource = org-nhi
+* entry[organizationOrg].fullUrl = "https://nhicore.nhi.gov.tw/pas/Organization/org-nhi"
+* entry[organizationOrg].resource = org-nhi
 
-* entry[26].fullUrl = "https://nhicore.nhi.gov.tw/pas/Organization/org-gene-example"
-* entry[26].resource = org-gene-example
+* entry[organizationGen].fullUrl = "https://nhicore.nhi.gov.tw/pas/Organization/org-gene-example"
+* entry[organizationGen].resource = org-gene-example
 
-* entry[27].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-medicalRecord-min"
-* entry[27].resource = doc-medicalRecord-min
+* entry[documentReference].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-medicalRecord-min"
+* entry[documentReference].resource = doc-medicalRecord-min
+
+* entry[vitalSigns].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-vital-signs"
+* entry[vitalSigns].resource = obs-vital-signs
