@@ -114,6 +114,3 @@ Usage: #example
 
 * entry[documentReference][3].fullUrl = "https://nhicore.nhi.gov.tw/pas/DocumentReference/doc-patientAssessment-min"
 * entry[documentReference][3].resource = doc-patientAssessment-min
-
-* entry[vitalSigns].fullUrl = "https://nhicore.nhi.gov.tw/pas/Observation/obs-vital-signs"
-* entry[vitalSigns].resource = obs-vital-signs

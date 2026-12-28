@@ -1,5 +1,6 @@
 Profile:        CoverageTWPAS
-Parent:         https://nhicore.nhi.gov.tw/base/StructureDefinition/Coverage-twnhibase
+//Parent:         https://nhicore.nhi.gov.tw/base/StructureDefinition/Coverage-twnhibase
+Parent:         Coverage
 Id:             Coverage-twpas
 Title:          "健保事前審查計畫-Coverage TWPAS"
 Description:    "此健保事前審查計畫-Coverage TWPAS Profile說明本IG如何進一步定義FHIR的Coverage Resource以呈現事前審查之健保事前審查計畫"
